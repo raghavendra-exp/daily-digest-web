@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Digest Hub — Word Power, PIB Official Feeds & India Banking News</title>
+  <meta name="description" content="Automated daily competitive exam digest at 8:00 AM IST: Word Power from The Hindu & Indian Express, official PIB Government of India releases, and India Banking News.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">8:00 AM IST</span>
+        <div>
+          <h1>Daily Telegram Digest</h1>
+          <p class="subtitle">Word Power &bull; PIB Official Feeds &bull; India Banking News</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a href="https://t.me/MyvocabAgent_bot" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Telegram Bot
+        </a>
+        <a href="https://github.com/raghavendra-exp/daily-digest-web" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          Repository
+        </a>
+        <button id="theme-toggle" class="btn btn-icon" aria-label="Toggle theme" title="Toggle Dark/Light Theme">
+          ☀️
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Status & Controls Bar -->
+    <section class="controls-bar">
+      <div class="controls-left">
+        <div class="date-picker-wrap">
+          <label for="date-select">Digest Date</label>
+          <select id="date-select" aria-label="Select digest date"></select>
+        </div>
+        <div class="sync-pill" id="sync-status">
+          <span class="live-dot"></span>
+          <span id="last-updated-text">Loading archive...</span>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="search-input" placeholder="Search words, PIB releases, banking news..." aria-label="Search digest content">
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs" role="tablist" aria-label="Digest Sections">
+      <button class="tab-btn active" data-tab="word-power" role="tab" aria-selected="true">
+        📚 Word Power <span class="tab-count" id="count-wp">0</span>
+      </button>
+      <button class="tab-btn" data-tab="pib-feeds" role="tab" aria-selected="false">
+        🏛️ PIB Official Feeds <span class="tab-count" id="count-pib">0</span>
+      </button>
+      <button class="tab-btn" data-tab="banking-news" role="tab" aria-selected="false">
+        🏦 India Banking News <span class="tab-count" id="count-bank">0</span>
+      </button>
+    </nav>
+
+    <!-- TAB 1: WORD POWER -->
+    <section id="tab-word-power" class="tab-panel active">
+      <div class="sub-filter-bar" id="wp-newspaper-tabs"></div>
+      <div id="wp-editorial-banner"></div>
+      <div class="vocab-grid" id="wp-grid"></div>
+    </section>
+
+    <!-- TAB 2: PIB OFFICIAL FEEDS -->
+    <section id="tab-pib-feeds" class="tab-panel">
+      <div class="sub-filter-bar" id="pib-category-filters"></div>
+      <div class="card-list" id="pib-list"></div>
+    </section>
+
+    <!-- TAB 3: INDIA BANKING NEWS -->
+    <section id="tab-banking-news" class="tab-panel">
+      <div id="banking-content"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Automated daily at <strong>08:00 AM IST</strong> via GitHub Actions &bull; Sources: The Hindu, The Indian Express, PIB (Govt of India), RBI, Economic Times, Business Standard</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
