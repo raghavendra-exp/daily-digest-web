@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13T09:50:13.190214+05:30",
+  "updated_at": "2026-12-13T16:26:11.823392+05:30",
   "latest_date": "2026-12-13",
   "days": [
     {
       "date": "2026-12-13",
       "display_date": "Sunday, 13 December 2026",
-      "generated_at": "2026-12-13T09:50:13.190197+05:30",
+      "generated_at": "2026-12-13T16:26:11.823360+05:30",
       "word_power": [
         {
           "newspaper": "THE HINDU",
@@ -13,114 +13,114 @@
           "editorial_url": "https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece",
           "words": [
             {
-              "word": "militant",
-              "ipa": "mˈɪlətənt",
-              "meaning": "Fighting or disposed to fight; belligerent, warlike.",
+              "word": "recognised",
+              "ipa": "rˈɛkəɡnaɪzd",
+              "meaning": "Non-Oxford British English standard spelling of recognized. [Notable; distinguished; honored.]",
+              "synonyms": [
+                "accredited",
+                "admitted",
+                "approved"
+              ],
+              "sentence": "When the Taliban established the first emirate in 1996 and hosted al-Qaeda, Pakistan was among the three countries to have recognised the Taliban regime."
+            },
+            {
+              "word": "insurgents",
+              "ipa": "ɪnsˈɜːrdʒənts",
+              "meaning": "One of several people who take up arms against the local state authority; a participant in insurgency.",
+              "synonyms": [
+                "disloyal",
+                "guerilla",
+                "guerrilla"
+              ],
+              "sentence": "When the insurgents returned to Kabul in August 2021, after the U.S."
+            },
+            {
+              "word": "emboldened",
+              "ipa": "ɛmbˈoʊldənd",
+              "meaning": "Having been made bold.",
+              "synonyms": [
+                "bold",
+                "erect",
+                "drunk"
+              ],
+              "sentence": "The Taliban’s return to power in Kabul, assisted by Islamabad, also emboldened the TTP, which is fighting the Pakistani establishment."
+            },
+            {
+              "word": "underlying",
+              "ipa": "əndərlˈaɪɪŋ",
+              "meaning": "basic or fundamental",
+              "synonyms": [
+                "basic",
+                "fundamental",
+                "implicit"
+              ],
+              "sentence": "Instead, Pakistan should reassess its policy of backing select militant groups and address the underlying reasons for widespread public resentment in Balochistan and Khyber..."
+            },
+            {
+              "word": "widespread",
+              "ipa": "wˈaɪdsprˈɛd",
+              "meaning": "Affecting, or found throughout, a large area (e.g. the entire land or body); broad in extent; widely diffused.",
+              "synonyms": [
+                "distributed",
+                "far-flung",
+                "general"
+              ],
+              "sentence": "Instead, Pakistan should reassess its policy of backing select militant groups and address the underlying reasons for widespread public resentment in Balochistan and Khyber..."
+            },
+            {
+              "word": "exploiting",
+              "ipa": "ˈɛksplɔɪtɪŋ",
+              "meaning": "To use (something) to someone's advantage, such as one's own benefit or a society's benefit.",
+              "synonyms": [
+                "deed",
+                "effort",
+                "feat"
+              ],
+              "sentence": "Instead, Pakistan should reassess its policy of backing select militant groups and address the underlying reasons for widespread public resentment in Balochistan and Khyber..."
+            },
+            {
+              "word": "triggered",
+              "ipa": "trˈɪɡərd",
+              "meaning": "Angered; agitated.",
+              "synonyms": [
+                "activate",
+                "actuate",
+                "gun trigger"
+              ],
+              "sentence": "TheDecember 4 terror attackon the Reko Diq gold-copper mining project in Balochistan has triggered another round of clashes between Pakistan and the Afghan Taliban."
+            },
+            {
+              "word": "pakistani",
+              "ipa": "pækɪstˈæni",
+              "meaning": "Of, from, or pertaining to Pakistan, or its people.",
+              "synonyms": [
+                "paki",
+                "pakistanee",
+                "saudi"
+              ],
+              "sentence": "Pakistani security forces later claimed to have rescued 19 hostages and killed the militants."
+            },
+            {
+              "word": "militants",
+              "ipa": "mˈɪlətənts",
+              "meaning": "An entrenched or aggressive adherent to a particular cause, now especially a member of a particular ideological faction.",
               "synonyms": [
                 "activist",
                 "aggressive",
                 "belligerent"
               ],
-              "sentence": "First, Pakistan has provided sanctuary to anti-India militant groups for decades."
+              "sentence": "Pakistani security forces later claimed to have rescued 19 hostages and killed the militants."
             },
             {
-              "word": "perpetrators",
-              "ipa": "pˈɜːrpətreɪtərz",
-              "meaning": "One who perpetrates; especially, one who commits an offence or crime.",
+              "word": "hindustan",
+              "ipa": "hˈɪndustæn",
+              "meaning": "India (Republic of India).",
               "synonyms": [
-                "culprit",
-                "wrongdoers",
-                "criminals"
+                "hindostan",
+                "hindoostan",
+                "hind"
               ],
-              "sentence": "Balochistan Chief Minister Sarfaraz Bugti said the perpetrators were sheltered on Afghan soil, while federal officials alleged that Indian intelligence had masterminded the..."
-            },
-            {
-              "word": "masterminded",
-              "ipa": "mˈæstərmaɪndɪd",
-              "meaning": "To act in the role of mastermind.",
-              "synonyms": [
-                "brain",
-                "conceiver",
-                "direct"
-              ],
-              "sentence": "Balochistan Chief Minister Sarfaraz Bugti said the perpetrators were sheltered on Afghan soil, while federal officials alleged that Indian intelligence had masterminded the..."
-            },
-            {
-              "word": "facility",
-              "ipa": "fəsˈɪlɪti",
-              "meaning": "The physical means or contrivances to make something (especially a public service) possible; the required equipment, infrastructure, location etc.",
-              "synonyms": [
-                "adeptness",
-                "adroitness",
-                "bathroom"
-              ],
-              "sentence": "A day later, the Afghan Taliban said they had struck a Pakistani intelligence-linked facility in Nushki, killing or wounding 24 officers."
-            },
-            {
-              "word": "balochistan",
-              "ipa": "bəlˈoʊkɪstæn",
-              "meaning": "A province of Pakistan. Capital: Quetta.",
-              "synonyms": [
-                "baluchistan",
-                "beloochistan",
-                "beluchistan"
-              ],
-              "sentence": "After the Taliban were toppled in 2001 following 9/11, Pakistan continued to host the Taliban’s Shura Council in Balochistan’s Quetta."
-            },
-            {
-              "word": "afghanistan",
-              "ipa": "æfɡˈænəstæn",
-              "meaning": "A landlocked country between Central Asia and South Asia. Official name: Islamic Emirate of Afghanistan. Capital and largest city: Kabul.",
-              "synonyms": [
-                "khorasan",
-                "islamic emirate of afghanistan",
-                "islamic republic of afghanistan"
-              ],
-              "sentence": "If it thinks that it can get out of the mess by bombing Afghanistan, it could be proved wrong again."
-            },
-            {
-              "word": "established",
-              "ipa": "ɪstˈæblɪʃt",
-              "meaning": "Having been in existence for a long time and therefore recognized and generally accepted.",
-              "synonyms": [
-                "accepted",
-                "accomplished",
-                "brought about"
-              ],
-              "sentence": "When the Taliban established the first emirate in 1996 and hosted al-Qaeda, Pakistan was among the three countries to have recognised the Taliban regime."
-            },
-            {
-              "word": "harbouring",
-              "ipa": "hˈɑːrbərɪŋ",
-              "meaning": "Standard spelling of harbor.",
-              "synonyms": [
-                "entertain",
-                "harbor",
-                "haven"
-              ],
-              "sentence": "Pakistan accusing the Taliban of harbouring terrorists is one of the deepest ironies of the present time."
-            },
-            {
-              "word": "separatist",
-              "ipa": "sˈɛpərətɪst",
-              "meaning": "A person who advocates or seeks the splitting of one country or territory into two politically independent countries or territories.",
-              "synonyms": [
-                "breakaway",
-                "independent",
-                "separationist"
-              ],
-              "sentence": "Pakistan accuses the Taliban regime of harbouring the Tehreek-e-Taliban Pakistan (TTP) and Baloch separatist groups, which carry out attacks in Balochistan and Pakistan’s t..."
-            },
-            {
-              "word": "terrorists",
-              "ipa": "tˈɛrərəsts",
-              "meaning": "A person, group, or organization that uses violent action, or the threat of violent action, to further political goals.",
-              "synonyms": [
-                "violent",
-                "insurgents",
-                "fanatics"
-              ],
-              "sentence": "Pakistan accusing the Taliban of harbouring terrorists is one of the deepest ironies of the present time."
+              "sentence": "Pakistan blamed ‘Fitna al-Hindustan’, a term it uses to describe Balochistan-based militant groups that it alleges are backed by India."
             }
           ]
         },
@@ -171,6 +171,16 @@
           {
             "source": "PIB Official",
             "ministry": "Prime Minister's Office",
+            "category": "International",
+            "title": "India-Canada Joint Statement",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349042",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
             "category": "National Affairs",
             "title": "Prime Minister meets with the Governor General of Canada",
             "summary": "Official PIB release (Prime Minister's Office).",
@@ -210,6 +220,36 @@
           },
           {
             "source": "PIB Official",
+            "ministry": "Rajya Sabha Secretariat",
+            "category": "Governance & Policy",
+            "title": "Vice-President of India, Speaker, Lok Sabha and other Dignitaries pay Tribute to the Martyrs of Parliament Attack",
+            "summary": "Official PIB release (Rajya Sabha Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349005",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "AYUSH",
+            "category": "National Affairs",
+            "title": "CCRAS launches Expression of Interest for AGNI 4.0 at 11th World Ayurveda Congress in Bhubaneswar",
+            "summary": "Official PIB release (AYUSH).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349048",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Commerce & Industry",
+            "category": "Economy & Finance",
+            "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
+            "summary": "Official PIB release (Ministry of Commerce & Industry).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348984",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
             "ministry": "Ministry of Commerce & Industry",
             "category": "Economy & Finance",
             "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
@@ -220,76 +260,43 @@
           },
           {
             "source": "PIB Official",
-            "ministry": "PIB Backgrounder",
-            "category": "Economy & Finance",
-            "title": "Global Care Economy",
-            "summary": "Official PIB release (PIB Backgrounder).",
-            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348968",
+            "ministry": "Ministry of Defence",
+            "category": "Governance & Policy",
+            "title": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349045",
             "published": "",
             "language": "en"
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "Prof. Ajay K. Sood delivers Dr. M. S. Valiathan Memorial Lecture and Inaugurates Dual Source and Dual Energy CT Scanner at SCTIMST",
-            "summary": "Press Information Bureau (Govt of India) update on Prof. Ajay K. Sood delivers Dr. M. S. Valiathan Memorial Lecture and Inaugurates Dual Source and Dual Energy CT Scanner at SCTIMST.",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWFBESkJ3NkxQaHBfOS1ZQXd0bWx2RFdVNkY4VXVsQ0RnVWhNMnZSNmZmc2gyblhvNWFyS0JDUzhkS1dxWjZLV1lpRjkxNmtnZnF0Vk0yNXRPYUxhcHFIOGcyLXRrWXM3MEE?oc=5",
-            "published": "Sat, 12 Dec 2026 16:07:00 GMT",
+            "ministry": "Ministry of Law and Justice",
+            "category": "Governance & Policy",
+            "title": "Union Minister Shri Arjun Ram Meghwal welcomes the presidential assent to the Constitution (One Hundred and Seventh Amendment) Act, 2026, describing it as a historic milestone in women’s empowerment and political represe...",
+            "summary": "Official PIB release (Ministry of Law and Justice).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349050",
+            "published": "",
             "language": "en"
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "Economy & Finance",
-            "title": "DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops",
-            "summary": "Press Information Bureau (Govt of India) update on DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SUDlqbGpEU0hpR1MwdjFsdzZhVFByd1ZfaFM4SzZkc0cwdWR3YzVkb19HM2kzUnVWNmt6X3FyeWxra1FFWU1qc0kwd2l0N2FpQTczbk1mUjF0TDZZWmlWSVhpcmFfaEsxSEdJ?oc=5",
-            "published": "Sat, 12 Dec 2026 16:05:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "State-Level Viksit Bharat Young Leaders Dialogue (VBYLD) 2027 Competitions Held",
-            "summary": "Press Information Bureau (Govt of India) update on State-Level Viksit Bharat Young Leaders Dialogue (VBYLD) 2027 Competitions Held.",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWnBSUnNyZFRqT2MzcEgtVzJHWlhDb3FhUl9nUVZvY1A4blJVOGJuOXAtbUY5U0JzWWY0MTBtZTlPYjFZeDFRR0hwOGQ0VUswQ0NzWVNOUncyOTdrRVoyQzZqZWNjektNQmc?oc=5",
-            "published": "Sat, 12 Dec 2026 15:49:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "First-ever National Tribal Food Festival Begins in Ooty, Nilgiris",
-            "summary": "Press Information Bureau (Govt of India) update on First-ever National Tribal Food Festival Begins in Ooty, Nilgiris.",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PdU0yOFV5SzZ4UllvbXl1MzdLZDR5SWZyYlZMMS11cGRoRUR4SG5KWjY3aC1mdjUwcXNBVEdsRU1uTUVKVzNKMG5WTFNVSXVlcUdycG43WGdxS1JjYWxoNU50SC1WVjVoZ0E?oc=5",
-            "published": "Sat, 12 Dec 2026 13:09:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "Union Minister Dr. Jitendra Singh Calls for Collective Effort to Combat India's Obesity Epidemic Through Futuristic Genetic, Molecular and Precision Strategies",
-            "summary": "Press Information Bureau (Govt of India) update on Union Minister Dr. Jitendra Singh Calls for Collective Effort to Combat India's Obesity Epidemic Through Futuristic Genetic, Molecular and Precision Strategies.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9haXFaUlRtOXkzaVo5cm1oZjdSRHA3QWMwNTRYN29RZWY5WXVnNFpUenY1eTdtQjI5NlVNQThCcXRibEdfYi0wZ2N4NTVPUGJOemlvM3RXQ0ZTVHQ5Ny03MHoySmU2c3c5aWZj?oc=5",
-            "published": "Sat, 12 Dec 2026 12:50:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "‘Kahani Bharat Ki – Gujarat Edition’ Opens to PMML",
-            "summary": "Press Information Bureau (Govt of India) update on ‘Kahani Bharat Ki – Gujarat Edition’ Opens to PMML.",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fVkE5TVN2VVNsUHZQWDUtTXVMRlJRdERVVWtrR0o0NDZ0MmVOa052VlZTUTl0NVJJeWx0RzQwY1BEd0swbklXaUJuXzFrTUUtallnX3VmakFraGRvVkdXTEhfal9NbXpDV2w1NzNvcV9HVFZlN09wbTQ3ams?oc=5",
-            "published": "Sat, 12 Dec 2026 12:08:00 GMT",
+            "ministry": "Ministry of Micro,Small & Medium Enterprises",
+            "category": "Governance & Policy",
+            "title": "NATIONAL RAMP CONCLAVE TO BE HELD IN NEW DELHI TOMORROW",
+            "summary": "Official PIB release (Ministry of Micro,Small & Medium Enterprises).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349013",
+            "published": "",
             "language": "en"
           }
         ],
         "highlights": [
+          {
+            "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
+            "category": "Economy & Finance",
+            "ministry": "Ministry of Commerce & Industry",
+            "summary": "Official PIB release (Ministry of Commerce & Industry).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348984"
+          },
           {
             "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
             "category": "Economy & Finance",
@@ -298,46 +305,39 @@
             "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348952"
           },
           {
-            "title": "Global Care Economy",
-            "category": "Economy & Finance",
-            "ministry": "PIB Backgrounder",
-            "summary": "Official PIB release (PIB Backgrounder).",
-            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348968"
+            "title": "Vice-President of India, Speaker, Lok Sabha and other Dignitaries pay Tribute to the Martyrs of Parliament Attack",
+            "category": "Governance & Policy",
+            "ministry": "Rajya Sabha Secretariat",
+            "summary": "Official PIB release (Rajya Sabha Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349005"
           },
           {
-            "title": "DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops",
-            "category": "Economy & Finance",
-            "ministry": "Press Information Bureau",
-            "summary": "Press Information Bureau (Govt of India) update on DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SUDlqbGpEU0hpR1MwdjFsdzZhVFByd1ZfaFM4SzZkc0cwdWR3YzVkb19HM2kzUnVWNmt6X3FyeWxra1FFWU1qc0kwd2l0N2FpQTczbk1mUjF0TDZZWmlWSVhpcmFfaEsxSEdJ?oc=5"
+            "title": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Defence",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349045"
           },
           {
-            "title": "Prime Minister’s Visit to Canada",
+            "title": "Union Minister Shri Arjun Ram Meghwal welcomes the presidential assent to the Constitution (One Hundred and Seventh Amendment) Act, 2026, describing it as a historic milestone in women’s empowerment and political represe...",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Law and Justice",
+            "summary": "Official PIB release (Ministry of Law and Justice).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349050"
+          },
+          {
+            "title": "NATIONAL RAMP CONCLAVE TO BE HELD IN NEW DELHI TOMORROW",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Micro,Small & Medium Enterprises",
+            "summary": "Official PIB release (Ministry of Micro,Small & Medium Enterprises).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349013"
+          },
+          {
+            "title": "India-Canada Joint Statement",
             "category": "International",
             "ministry": "Prime Minister's Office",
             "summary": "Official PIB release (Prime Minister's Office).",
-            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348957"
-          },
-          {
-            "title": "List of Outcomes: Prime Minister’s visit to Canada",
-            "category": "International",
-            "ministry": "Prime Minister's Office",
-            "summary": "Official PIB release (Prime Minister's Office).",
-            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348956"
-          },
-          {
-            "title": "Prime Minister meets with the Governor General of Canada",
-            "category": "National Affairs",
-            "ministry": "Prime Minister's Office",
-            "summary": "Official PIB release (Prime Minister's Office).",
-            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348958"
-          },
-          {
-            "title": "Prime Minister’s press statement during a joint press statement with the Prime Minister of Canada",
-            "category": "National Affairs",
-            "ministry": "Prime Minister's Office",
-            "summary": "Official PIB release (Prime Minister's Office).",
-            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2348954"
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2349042"
           }
         ]
       }
