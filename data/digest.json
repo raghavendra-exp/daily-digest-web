@@ -1,7 +1,382 @@
 {
-  "updated_at": "2026-12-14T23:15:55.093991+05:30",
-  "latest_date": "2026-12-14",
+  "updated_at": "2026-12-16T03:24:55.997579+05:30",
+  "latest_date": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-16",
+      "display_date": "Wednesday, 16 December 2026",
+      "generated_at": "2026-12-16T03:24:55.997559+05:30",
+      "word_power": [
+        {
+          "newspaper": "THE HINDU",
+          "editorial_title": "Mend the farm: on November’s retail inflation",
+          "editorial_url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece",
+          "words": [
+            {
+              "word": "consecutive",
+              "ipa": "kənsˈɛkjətɪv",
+              "meaning": "Following, in succession, without interruption.",
+              "synonyms": [
+                "back-to-back",
+                "continuous",
+                "ordered"
+              ],
+              "sentence": "It is above the RBI’s upper tolerance limit of 6% for a second consecutive month and the highest in the 2024-base series."
+            },
+            {
+              "word": "consumption",
+              "ipa": "kənsˈʌmpʃən",
+              "meaning": "The act of eating, drinking or using.",
+              "synonyms": [
+                "economic consumption",
+                "expenditure",
+                "ingestion"
+              ],
+              "sentence": "This segment carries greater weight in the rural consumption basket at 44.8%, compared with 34.2% in the urban basket."
+            },
+            {
+              "word": "employment",
+              "ipa": "ɛmplˈɔɪmənt",
+              "meaning": "The occupation or work for which one is used, and often paid.",
+              "synonyms": [
+                "employ",
+                "engagement",
+                "exercise"
+              ],
+              "sentence": "Moreover, the likelyimpact of a strengthening El Niño on farm outputcould further strain rural incomes and employment."
+            },
+            {
+              "word": "moderation",
+              "ipa": "mɑdərˈeɪʃən",
+              "meaning": "The state or quality of being moderate; avoidance of extremes",
+              "synonyms": [
+                "easing",
+                "moderateness",
+                "relief"
+              ],
+              "sentence": "The moderation in wholesale inflation offers some relief."
+            },
+            {
+              "word": "inflation",
+              "ipa": "ɪnflˈeɪʃən",
+              "meaning": "An increase in the quantity of money, leading to a devaluation of existing money, adjusted for by way of higher nominal values.",
+              "synonyms": [
+                "rising prices",
+                "rise",
+                "surge"
+              ],
+              "sentence": "The same holds for food and beverages inflation."
+            },
+            {
+              "word": "tolerance",
+              "ipa": "tˈɑːlərəns",
+              "meaning": "The ability or practice of tolerating; an acceptance of or patience with the beliefs, opinions or practices of others; a lack of bigotry.",
+              "synonyms": [
+                "allowance",
+                "leeway",
+                "margin"
+              ],
+              "sentence": "It is above the RBI’s upper tolerance limit of 6% for a second consecutive month and the highest in the 2024-base series."
+            },
+            {
+              "word": "discretionary",
+              "ipa": "dɪskrˈɛʃənɛri",
+              "meaning": "Available at one's discretion; able to be used as one chooses; left to or regulated by one's own discretion or judgment.",
+              "synonyms": [
+                "arbitrary",
+                "discretional",
+                "unrestricted"
+              ],
+              "sentence": "A rise in prices here would squeeze discretionary rural spending."
+            },
+            {
+              "word": "strengthening",
+              "ipa": "strˈɛŋθənɪŋ",
+              "meaning": "The process by which something is strengthened.",
+              "synonyms": [
+                "fortification",
+                "fortifying",
+                "invigorating"
+              ],
+              "sentence": "Moreover, the likelyimpact of a strengthening El Niño on farm outputcould further strain rural incomes and employment."
+            },
+            {
+              "word": "approximately",
+              "ipa": "əprˈɑːksəmətli",
+              "meaning": "Imprecise but close to in quantity or amount.",
+              "synonyms": [
+                "about",
+                "around",
+                "close to"
+              ],
+              "sentence": "The November Indian crude basket averaged approximately $93.28 a barrel, against $119.91 in October, a decline of about 22%."
+            },
+            {
+              "word": "manufactured",
+              "ipa": "mænjəfˈæktʃərd",
+              "meaning": "manmade; produced by humans rather than nature",
+              "synonyms": [
+                "factory-made",
+                "made",
+                "constructed"
+              ],
+              "sentence": "Yet, manufactured products, which account for 63.13% of the WPI basket, remain a concern."
+            }
+          ]
+        },
+        {
+          "newspaper": "THE INDIAN EXPRESS",
+          "editorial_title": "After India-Canada trade deal, raise the game at home",
+          "editorial_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXNrMXRxMnZhNzdINkVpU0tyS05MeTV2YkZDMGt6TUt3TGoxNWVZUUpsZHJDZzl5blNCTGFGX3BqdUVZUDVHdkhxdVJjMF9SZl9KVzl2RXVTbUFpQThlVkZkN29rM1IxcHVhSWltZU84QXJOOEQyTGpycjdtVXUzYlowODNNY3RxNVRZVDhpdjFNU0dNeFHSAZwBQVVfeXFMT3J4YVNMYUN0WFRDdnNXTHo2dksxYnd4ZUZEOHQydkVicVVOdFdlSlE2aUNmYlkzLUxXdEdXSC11UGFQTkU3X2ROMExpTVhoTHlhQm9aaEtvRDFiOFJlTWJFSmRuNDhob29uQlBORHB1M0lVeGhJWHd6UEF6WlRyVmxBWjdyVE5jVzVVSHpmRTNGa2pLQm12eEdNS0ti?oc=5",
+          "words": [
+            {
+              "word": "canada",
+              "ipa": "kˈænədə",
+              "meaning": "A country in North America. Capital: Ottawa. Largest city: Toronto.",
+              "synonyms": [
+                "dominion",
+                "kanata",
+                "canuckland"
+              ],
+              "sentence": "After India-Canada trade deal, raise the game at home"
+            }
+          ]
+        }
+      ],
+      "banking_news": {
+        "top_stories": [
+          {
+            "headline": "Banks move ministry for faster settlement in guarantee schemes",
+            "two_line_summary": "The demand comes amid growing reliance on government-backed credit guarantee schemes.\nThe Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) approved guarantees worth Rs 4.33 lakh crore in FY26, up nearly 42% from Rs 3.06 lakh crore in the previous financial year and more than double the Rs 2.03 lakh crore approved in FY24."
+          },
+          {
+            "headline": "Sanjay Malhotra: The RBI governor rewriting India's monetary and regulatory playbook",
+            "two_line_summary": "Developments around sanjay malhotra: the rbi governor rewriting india's monetary and regulatory playbook continue to evolve as market participants track regulatory implications.\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "RBI expands banking services that business correspondent touchpoints can offer",
+            "two_line_summary": "RBI expands banking services that business correspondent touchpoints can offer\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "Competition regulator approves Bank of America acquisition of Jio Financial stake",
+            "two_line_summary": "Competition regulator approves Bank of America acquisition of Jio Financial stake\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "CreditAccess Grameen reports spurt in early delinquency in drought-hit Maharashtra",
+            "two_line_summary": "CreditAccess Grameen reports spurt in early delinquency in drought-hit Maharashtra\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "RBI gives banks flexibility to decide business correspondent services, payments",
+            "two_line_summary": "RBI gives banks flexibility to decide business correspondent services, payments\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          }
+        ],
+        "rbi_policy_updates": "• RBI Issues Amendment Directions on ‘Branch Authorisation’\n• RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026\n• State Government Securities - Full Auction Result",
+        "key_data_points": {
+          "repo_rate": "Not available in today's sources",
+          "crr": "Not available in today's sources",
+          "slr": "Not available in today's sources",
+          "cpi_inflation": "Not available in today's sources",
+          "gross_npa": "Not available in today's sources"
+        },
+        "banking_terms": [
+          {
+            "term": "Willful Defaulter",
+            "definition": "A borrower who deliberately fails to meet repayment obligations despite possessing the financial capacity to honor the debt."
+          },
+          {
+            "term": "Asset-Liability Mismatch (ALM)",
+            "definition": "A structural risk occurring when the maturity profiles of a bank's assets (loans) and liabilities (deposits) are misaligned."
+          },
+          {
+            "term": "Letter of Credit (LC)",
+            "definition": "A letter from a bank guaranteeing that a buyer's payment to a seller will be received on time and for the correct amount."
+          },
+          {
+            "term": "Bank Guarantee (BG)",
+            "definition": "A financial guarantee issued by a lending institution promising to meet the debt liabilities of a debtor if they fail to settle."
+          },
+          {
+            "term": "White Label ATM (WLA)",
+            "definition": "Automated teller machines set up, owned, and operated by non-bank entities under authorization from the RBI."
+          }
+        ]
+      },
+      "pib_feeds": {
+        "items": [
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "International",
+            "title": "Prime Minister's remarks at the G20 Summit: Session 2 \"Energy Abundance\"",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350134",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "National Affairs",
+            "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
+            "summary": "Press Information Bureau (Govt of India) update on IndiGo check-in systems restored after global Microsoft Azure outage.",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5",
+            "published": "Tue, 15 Dec 2026 18:44:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "National Affairs",
+            "title": "CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution",
+            "summary": "Press Information Bureau (Govt of India) update on CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution.",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HRGZGdWJIbkpUb0ZTZEVka0s1Rk5ZRE5kdEdKSmhHTnJJZWlZNm05WkNSNExnNkRTY3pBOS1EWmRxbUo0UnlVWWp6ZDBGc1JFRlVZeFlfdy02aUxDbEVYZmpWTFQxUWlkQkE?oc=5",
+            "published": "Tue, 15 Dec 2026 17:39:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "National Affairs",
+            "title": "TDB-DST supports Development and Commercialisation of Indigenous 32-Slice CT Scanner by Panacea Medical Technologies Pvt. Ltd.",
+            "summary": "Press Information Bureau (Govt of India) update on TDB-DST supports Development and Commercialisation of Indigenous 32-Slice CT Scanner by Panacea Medical Technologies Pvt. Ltd..",
+            "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOY0JUSEpBMjNUcV9FajN4ZWI0UHQ0d2wzQTZiVFRSa2tiQVowUmhwcndxLV9yWVZNWXZNY0pDVnBWeWxkeDZvajRmNl91SU5nemFBT0VCd1BtRUJRcmpoTWxGR1QyNFpQYkdLWFFQekg5RkRIaWRaWEVadnJDcTM2amxVUFlNNkJtQ01tcUVFb0VTV3puTlluVE5OZEoxNDR2WXZ5d2xXNml4OEpLVVp6eEFtUlNsa3lBQ0pfcV9EUGFyN2l5d3RoME03Z3h5aG80Tklwd0FuMW1yX1FMQ0VkTnJ0V2VkbVNVWkl0b0NJWGh5UVpEd0hPdlZ3ZnJjdGx5SDd0b283Qm9oUDZJYTJDTVVhWl81QWoyQ0dHQ0NrMDJxZlIxa1pfX0dpTmlYZm9TSUxzbHVXYlBhVERMbEZ3Z2QwOWRlVVZ4S1VyWUhRbDNOaVUwODRoblBoR254b1JkMlBFTXdvRW1LNF9NMVY5Z2xvUURsQWFKUHhGUFJR?oc=5",
+            "published": "Tue, 15 Dec 2026 17:39:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "Economy & Finance",
+            "title": "India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today",
+            "summary": "Press Information Bureau (Govt of India) update on India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today.",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HbkpNUTR3MExUODQtOFQ2bm84N1NJTHVsa3ItWVVXblFfSlpTY1lPNG5JamNxbkRwZV9HWUpCUmhCSS1UUWtERDNLOVNDVm1EZ05HQ0EzQzBwUlhrekUxbGtvdFBCdkVMR0Y0?oc=5",
+            "published": "Tue, 15 Dec 2026 11:47:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "Economy & Finance",
+            "title": "India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students",
+            "summary": "Press Information Bureau (Govt of India) update on India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students.",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VXzBYamk3LTlyNWNNa1k5OWJWT0tidzVhbExDVWZDWDV3dmg1UkR3TzN5Q1p2VThOQmFCMm9xVXBPRzlQanMwbUtUYUhwbnlFa094WWtRRVRfTU50bC1ZWFRobmJEQ0NxaGt2SWNQWEdfdVBkVklJQ010X1FDUQ?oc=5",
+            "published": "Tue, 15 Dec 2026 11:22:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "Governance & Policy",
+            "title": "Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav",
+            "summary": "Press Information Bureau (Govt of India) update on Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav.",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42amlGY0ZHWVVKanBySFNqMUkwb2hrWDlrdkM1SXB6eHMwUExPaDljU0lFUUFpczBSTW5namFfLXM4U1FsVXgtQU51d1hkOUxXMUVDcXBIV0dGdUd6aGlObWJLanMwdC1hQXc?oc=5",
+            "published": "Tue, 15 Dec 2026 10:56:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "National Affairs",
+            "title": "Apply for Fresh Accreditation",
+            "summary": "Press Information Bureau (Govt of India) update on Apply for Fresh Accreditation.",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazFGbG9HM1JlakhGVlBlc3pDV1RUNmVCS0VmUmpIRWNfa1VFZk9mZGZzd09RN3FQSnhRa3pkUExUWmc3UmdOSDNzUTdFTGlwc3ltQ3pQcWh3Y0ZWUlNnbkU5b1AxUzdkeFltMlllMnhuanlTVUUxMVRtREtvcmFud2ZKLW1fRExq?oc=5",
+            "published": "Tue, 15 Dec 2026 09:58:28 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "National Affairs",
+            "title": "NHRC, India to hold 'Open Hearing and Camp Sitting' at Bengaluru, Karnataka on 17th and 18th December 2026",
+            "summary": "Press Information Bureau (Govt of India) update on NHRC, India to hold 'Open Hearing and Camp Sitting' at Bengaluru, Karnataka on 17th and 18th December 2026.",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfbDZLTHBXZTJOMWZmV0s2bE5nRm5pR25SVU8xaXljTXg1MGxrX1JLRk9SU0FnUW9ERTRRUHVkVUEyRjFjWjlKQlRyZGE2MDNkMDgzNmV6Mk1HYmtxc0JlNXQ3R3JOdUZrZUFF?oc=5",
+            "published": "Tue, 15 Dec 2026 09:47:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "National Affairs",
+            "title": "Maintaining Drugs Standards",
+            "summary": "Press Information Bureau (Govt of India) update on Maintaining Drugs Standards.",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MNWZlR0lOalZyRkpqaXZaWElpZTVJODZHX2hqYnYtSU9IMDROSjRMV0ZrQ3ZadVFTcG1aLUYxNGdwaW9MVjFHeXA0M0ctUkxBdS1lTVpURXRfbW5VX2RIazAwTEN3TTRQN3o4WVVCM3hpSm1wSG1Ca2gtNXA0QQ?oc=5",
+            "published": "Tue, 15 Dec 2026 04:49:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "National Affairs",
+            "title": "Prime Minister pays homage to Sardar Vallabhbhai Patel on his Punya Tithi",
+            "summary": "Press Information Bureau (Govt of India) update on Prime Minister pays homage to Sardar Vallabhbhai Patel on his Punya Tithi.",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lc1VDTV8xSmxlT1hidE44TWstYmNtc1h3SUZIZkJ2SmRJbjdmVFMyTnZKVVhOZk94LXlUQzNhT2I0QjhqXzY4WkJucFJYZXhTYTFZRXc1VVNrMGVyMS1GMC1DdVB3NWRucElVbzVURktUYkhSbDkwUnB0NDQ?oc=5",
+            "published": "Tue, 15 Dec 2026 04:08:00 GMT",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Press Information Bureau",
+            "category": "Economy & Finance",
+            "title": "India–United States Interim Bilateral Trade Agreement",
+            "summary": "Press Information Bureau (Govt of India) update on India–United States Interim Bilateral Trade Agreement.",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oUFY5U2xBV25ReVhVYU83aWJQUEgtWGZUOE8tbTRWWjhxNDZBaE9VMnM5RVRxNFB5R1hnckhHUzA1cnJEM0pqR0hvVlh2bEhQSUdxcVoybGh1WGdvMzdpdU5iWXdjYWRmS3p3?oc=5",
+            "published": "Mon, 14 Dec 2026 21:22:00 GMT",
+            "language": "en"
+          }
+        ],
+        "highlights": [
+          {
+            "title": "India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today",
+            "category": "Economy & Finance",
+            "ministry": "Press Information Bureau",
+            "summary": "Press Information Bureau (Govt of India) update on India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today.",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HbkpNUTR3MExUODQtOFQ2bm84N1NJTHVsa3ItWVVXblFfSlpTY1lPNG5JamNxbkRwZV9HWUpCUmhCSS1UUWtERDNLOVNDVm1EZ05HQ0EzQzBwUlhrekUxbGtvdFBCdkVMR0Y0?oc=5"
+          },
+          {
+            "title": "India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students",
+            "category": "Economy & Finance",
+            "ministry": "Press Information Bureau",
+            "summary": "Press Information Bureau (Govt of India) update on India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students.",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VXzBYamk3LTlyNWNNa1k5OWJWT0tidzVhbExDVWZDWDV3dmg1UkR3TzN5Q1p2VThOQmFCMm9xVXBPRzlQanMwbUtUYUhwbnlFa094WWtRRVRfTU50bC1ZWFRobmJEQ0NxaGt2SWNQWEdfdVBkVklJQ010X1FDUQ?oc=5"
+          },
+          {
+            "title": "India–United States Interim Bilateral Trade Agreement",
+            "category": "Economy & Finance",
+            "ministry": "Press Information Bureau",
+            "summary": "Press Information Bureau (Govt of India) update on India–United States Interim Bilateral Trade Agreement.",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oUFY5U2xBV25ReVhVYU83aWJQUEgtWGZUOE8tbTRWWjhxNDZBaE9VMnM5RVRxNFB5R1hnckhHUzA1cnJEM0pqR0hvVlh2bEhQSUdxcVoybGh1WGdvMzdpdU5iWXdjYWRmS3p3?oc=5"
+          },
+          {
+            "title": "Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav",
+            "category": "Governance & Policy",
+            "ministry": "Press Information Bureau",
+            "summary": "Press Information Bureau (Govt of India) update on Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav.",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42amlGY0ZHWVVKanBySFNqMUkwb2hrWDlrdkM1SXB6eHMwUExPaDljU0lFUUFpczBSTW5namFfLXM4U1FsVXgtQU51d1hkOUxXMUVDcXBIV0dGdUd6aGlObWJLanMwdC1hQXc?oc=5"
+          },
+          {
+            "title": "Prime Minister's remarks at the G20 Summit: Session 2 \"Energy Abundance\"",
+            "category": "International",
+            "ministry": "Prime Minister's Office",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350134"
+          },
+          {
+            "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
+            "category": "National Affairs",
+            "ministry": "Press Information Bureau",
+            "summary": "Press Information Bureau (Govt of India) update on IndiGo check-in systems restored after global Microsoft Azure outage.",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5"
+          },
+          {
+            "title": "CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution",
+            "category": "National Affairs",
+            "ministry": "Press Information Bureau",
+            "summary": "Press Information Bureau (Govt of India) update on CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution.",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HRGZGdWJIbkpUb0ZTZEVka0s1Rk5ZRE5kdEdKSmhHTnJJZWlZNm05WkNSNExnNkRTY3pBOS1EWmRxbUo0UnlVWWp6ZDBGc1JFRlVZeFlfdy02aUxDbEVYZmpWTFQxUWlkQkE?oc=5"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-14",
       "display_date": "Monday, 14 December 2026",
