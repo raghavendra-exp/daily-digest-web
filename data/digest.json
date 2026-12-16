@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T03:24:55.997579+05:30",
+  "updated_at": "2026-12-16T19:07:39.159693+05:30",
   "latest_date": "2026-12-16",
   "days": [
     {
       "date": "2026-12-16",
       "display_date": "Wednesday, 16 December 2026",
-      "generated_at": "2026-12-16T03:24:55.997559+05:30",
+      "generated_at": "2026-12-16T19:07:39.159671+05:30",
       "word_power": [
         {
           "newspaper": "THE HINDU",
@@ -13,114 +13,114 @@
           "editorial_url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece",
           "words": [
             {
-              "word": "consecutive",
-              "ipa": "kənsˈɛkjətɪv",
-              "meaning": "Following, in succession, without interruption.",
+              "word": "potentially",
+              "ipa": "pətˈɛnʃəli",
+              "meaning": "In a manner showing much potential; with the possibility of happening in a given way.",
               "synonyms": [
-                "back-to-back",
-                "continuous",
-                "ordered"
+                "possibly",
+                "plausibly",
+                "conceivably"
               ],
-              "sentence": "It is above the RBI’s upper tolerance limit of 6% for a second consecutive month and the highest in the 2024-base series."
+              "sentence": "Fuel and power, mineral oils, and coal and lignite inflation also moderated, potentially easing input and freight costs, although the pass-through to retail prices will tak..."
             },
             {
-              "word": "consumption",
-              "ipa": "kənsˈʌmpʃən",
-              "meaning": "The act of eating, drinking or using.",
+              "word": "merchandise",
+              "ipa": "mˈɜːrtʃəndaɪz",
+              "meaning": "Goods which are or were offered or intended for sale.",
               "synonyms": [
-                "economic consumption",
-                "expenditure",
-                "ingestion"
+                "product",
+                "trade",
+                "wares"
               ],
-              "sentence": "This segment carries greater weight in the rural consumption basket at 44.8%, compared with 34.2% in the urban basket."
+              "sentence": "November merchandise imports reached $91.71 billion, up 45.64% year-on-year."
             },
             {
-              "word": "employment",
-              "ipa": "ɛmplˈɔɪmənt",
-              "meaning": "The occupation or work for which one is used, and often paid.",
+              "word": "households",
+              "ipa": "hˈaʊshoʊldz",
+              "meaning": "Collectively, all the persons who live in a given house; a family including attendants, servants etc.; a domestic or family establishment.",
               "synonyms": [
-                "employ",
-                "engagement",
-                "exercise"
+                "domestic",
+                "family",
+                "home"
               ],
-              "sentence": "Moreover, the likelyimpact of a strengthening El Niño on farm outputcould further strain rural incomes and employment."
+              "sentence": "The surge has hit rural households harder."
             },
             {
-              "word": "moderation",
-              "ipa": "mɑdərˈeɪʃən",
-              "meaning": "The state or quality of being moderate; avoidance of extremes",
+              "word": "marginally",
+              "ipa": "mˈɑːrdʒənəli",
+              "meaning": "In a marginal manner, or to a marginal extent; barely sufficiently; slightly.",
               "synonyms": [
-                "easing",
-                "moderateness",
-                "relief"
+                "scarcely",
+                "narrowly",
+                "minimally"
+              ],
+              "sentence": "Rural inflation was higher than urban inflation through 2026, except January, when it was marginally lower."
+            },
+            {
+              "word": "percentage",
+              "ipa": "pərsˈɛntədʒ",
+              "meaning": "The amount, number or rate of something, regarded as part of a total of 100; a part of a whole.",
+              "synonyms": [
+                "part",
+                "pct",
+                "per centum"
+              ],
+              "sentence": "The gap widened from 0.81 percentage points in June to 1.28 points in November."
+            },
+            {
+              "word": "automakers",
+              "ipa": "ˈɔːtoʊmeɪkərz",
+              "meaning": "A person or company that manufactures automobiles; usually used to refer to a large corporation such as General Motors, Toyota, and so on.",
+              "synonyms": [
+                "automobiles",
+                "carmaker",
+                "car maker"
+              ],
+              "sentence": "However, with automakers announcing price increases, a return of inflation below the RBI’s 6% ceiling looks difficult in the near term, despite the central bank’s 50-basis-..."
+            },
+            {
+              "word": "announcing",
+              "ipa": "ənˈaʊnsɪŋ",
+              "meaning": "To give public notice of, especially for the first time; to make known.",
+              "synonyms": [
+                "annunciate",
+                "declare",
+                "denote"
+              ],
+              "sentence": "However, with automakers announcing price increases, a return of inflation below the RBI’s 6% ceiling looks difficult in the near term, despite the central bank’s 50-basis-..."
+            },
+            {
+              "word": "wholesale",
+              "ipa": "hˈoʊlseɪl",
+              "meaning": "The sale of products, often in large quantities, to retailers or other merchants.",
+              "synonyms": [
+                "in large quantities",
+                "indiscriminate",
+                "sweeping"
               ],
               "sentence": "The moderation in wholesale inflation offers some relief."
             },
             {
-              "word": "inflation",
-              "ipa": "ɪnflˈeɪʃən",
-              "meaning": "An increase in the quantity of money, leading to a devaluation of existing money, adjusted for by way of higher nominal values.",
+              "word": "moderated",
+              "ipa": "mˈɑːdəreɪtɪd",
+              "meaning": "having elements or qualities mixed in proper or suitable proportions; especially made less severe",
               "synonyms": [
-                "rising prices",
-                "rise",
-                "surge"
+                "tempered",
+                "qualified",
+                "moderations"
               ],
-              "sentence": "The same holds for food and beverages inflation."
+              "sentence": "Fuel and power, mineral oils, and coal and lignite inflation also moderated, potentially easing input and freight costs, although the pass-through to retail prices will tak..."
             },
             {
-              "word": "tolerance",
-              "ipa": "tˈɑːlərəns",
-              "meaning": "The ability or practice of tolerating; an acceptance of or patience with the beliefs, opinions or practices of others; a lack of bigotry.",
+              "word": "increased",
+              "ipa": "ɪnkrˈiːst",
+              "meaning": "made greater in size or amount or degree",
               "synonyms": [
-                "allowance",
-                "leeway",
-                "margin"
+                "accrued",
+                "accumulated",
+                "augmented"
               ],
-              "sentence": "It is above the RBI’s upper tolerance limit of 6% for a second consecutive month and the highest in the 2024-base series."
-            },
-            {
-              "word": "discretionary",
-              "ipa": "dɪskrˈɛʃənɛri",
-              "meaning": "Available at one's discretion; able to be used as one chooses; left to or regulated by one's own discretion or judgment.",
-              "synonyms": [
-                "arbitrary",
-                "discretional",
-                "unrestricted"
-              ],
-              "sentence": "A rise in prices here would squeeze discretionary rural spending."
-            },
-            {
-              "word": "strengthening",
-              "ipa": "strˈɛŋθənɪŋ",
-              "meaning": "The process by which something is strengthened.",
-              "synonyms": [
-                "fortification",
-                "fortifying",
-                "invigorating"
-              ],
-              "sentence": "Moreover, the likelyimpact of a strengthening El Niño on farm outputcould further strain rural incomes and employment."
-            },
-            {
-              "word": "approximately",
-              "ipa": "əprˈɑːksəmətli",
-              "meaning": "Imprecise but close to in quantity or amount.",
-              "synonyms": [
-                "about",
-                "around",
-                "close to"
-              ],
-              "sentence": "The November Indian crude basket averaged approximately $93.28 a barrel, against $119.91 in October, a decline of about 22%."
-            },
-            {
-              "word": "manufactured",
-              "ipa": "mænjəfˈæktʃərd",
-              "meaning": "manmade; produced by humans rather than nature",
-              "synonyms": [
-                "factory-made",
-                "made",
-                "constructed"
-              ],
-              "sentence": "Yet, manufactured products, which account for 63.13% of the WPI basket, remain a concern."
+              "sentence": "Consumer food price inflation increased from 8.94% to 9.04%, led by onions (117.87%), garlic (65.84%) and sugar (32.64%)."
             }
           ]
         },
@@ -170,7 +170,7 @@
             "two_line_summary": "RBI gives banks flexibility to decide business correspondent services, payments\nKey financial stakeholders are assessing operational impacts across the banking sector."
           }
         ],
-        "rbi_policy_updates": "• RBI Issues Amendment Directions on ‘Branch Authorisation’\n• RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026\n• State Government Securities - Full Auction Result",
+        "rbi_policy_updates": "• Treasury Bills: Full Auction Result\n• 91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off\n• Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
         "key_data_points": {
           "repo_rate": "Not available in today's sources",
           "crr": "Not available in today's sources",
@@ -205,9 +205,59 @@
         "items": [
           {
             "source": "PIB Official",
+            "ministry": "Vice President's Secretariat",
+            "category": "Economy & Finance",
+            "title": "Vice-President graces Indian Chamber of Commerce Foundation Day celebrations; releases ICC Centenary Book",
+            "summary": "Official PIB release (Vice President's Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350493",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Vice President's Secretariat",
+            "category": "National Affairs",
+            "title": "Vice-President to Visit Uttarakhand on December 17",
+            "summary": "Official PIB release (Vice President's Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350319",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Lok Sabha Secretariat",
+            "category": "National Affairs",
+            "title": "JAIN PHILOSOPHY’S MESSAGE OF TRUTH, NON-VIOLENCE AND COMPASSION PROVIDES DIRECTION FOR SOCIAL TRANSFORMATION: LOK SABHA SPEAKER",
+            "summary": "Official PIB release (Lok Sabha Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350464",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "National Affairs",
+            "title": "Prime Minister pays homage to the brave soldiers of the 1971 war on Vijay Diwas",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350146",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
             "ministry": "Prime Minister's Office",
             "category": "International",
-            "title": "Prime Minister's remarks at the G20 Summit: Session 2 \"Energy Abundance\"",
+            "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350136",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "International",
+            "title": "English Translation of Prime Minister’s Remarks during the G20 Summit: Session 2-\"Energy Abundance\"",
             "summary": "Official PIB release (Prime Minister's Office).",
             "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350134",
             "published": "",
@@ -215,164 +265,114 @@
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
-            "summary": "Press Information Bureau (Govt of India) update on IndiGo check-in systems restored after global Microsoft Azure outage.",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5",
-            "published": "Tue, 15 Dec 2026 18:44:00 GMT",
+            "ministry": "AYUSH",
+            "category": "Agriculture & Environment",
+            "title": "India Presents ‘Farm to Pharma, Farmer to Globe’ Vision for Herbal Medicine Quality at WHO-IRCH International Workshop",
+            "summary": "Official PIB release (AYUSH).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350327",
+            "published": "",
             "language": "en"
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution",
-            "summary": "Press Information Bureau (Govt of India) update on CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution.",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HRGZGdWJIbkpUb0ZTZEVka0s1Rk5ZRE5kdEdKSmhHTnJJZWlZNm05WkNSNExnNkRTY3pBOS1EWmRxbUo0UnlVWWp6ZDBGc1JFRlVZeFlfdy02aUxDbEVYZmpWTFQxUWlkQkE?oc=5",
-            "published": "Tue, 15 Dec 2026 17:39:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "TDB-DST supports Development and Commercialisation of Indigenous 32-Slice CT Scanner by Panacea Medical Technologies Pvt. Ltd.",
-            "summary": "Press Information Bureau (Govt of India) update on TDB-DST supports Development and Commercialisation of Indigenous 32-Slice CT Scanner by Panacea Medical Technologies Pvt. Ltd..",
-            "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOY0JUSEpBMjNUcV9FajN4ZWI0UHQ0d2wzQTZiVFRSa2tiQVowUmhwcndxLV9yWVZNWXZNY0pDVnBWeWxkeDZvajRmNl91SU5nemFBT0VCd1BtRUJRcmpoTWxGR1QyNFpQYkdLWFFQekg5RkRIaWRaWEVadnJDcTM2amxVUFlNNkJtQ01tcUVFb0VTV3puTlluVE5OZEoxNDR2WXZ5d2xXNml4OEpLVVp6eEFtUlNsa3lBQ0pfcV9EUGFyN2l5d3RoME03Z3h5aG80Tklwd0FuMW1yX1FMQ0VkTnJ0V2VkbVNVWkl0b0NJWGh5UVpEd0hPdlZ3ZnJjdGx5SDd0b283Qm9oUDZJYTJDTVVhWl81QWoyQ0dHQ0NrMDJxZlIxa1pfX0dpTmlYZm9TSUxzbHVXYlBhVERMbEZ3Z2QwOWRlVVZ4S1VyWUhRbDNOaVUwODRoblBoR254b1JkMlBFTXdvRW1LNF9NMVY5Z2xvUURsQWFKUHhGUFJR?oc=5",
-            "published": "Tue, 15 Dec 2026 17:39:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "Economy & Finance",
-            "title": "India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today",
-            "summary": "Press Information Bureau (Govt of India) update on India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HbkpNUTR3MExUODQtOFQ2bm84N1NJTHVsa3ItWVVXblFfSlpTY1lPNG5JamNxbkRwZV9HWUpCUmhCSS1UUWtERDNLOVNDVm1EZ05HQ0EzQzBwUlhrekUxbGtvdFBCdkVMR0Y0?oc=5",
-            "published": "Tue, 15 Dec 2026 11:47:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "Economy & Finance",
-            "title": "India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students",
-            "summary": "Press Information Bureau (Govt of India) update on India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students.",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VXzBYamk3LTlyNWNNa1k5OWJWT0tidzVhbExDVWZDWDV3dmg1UkR3TzN5Q1p2VThOQmFCMm9xVXBPRzlQanMwbUtUYUhwbnlFa094WWtRRVRfTU50bC1ZWFRobmJEQ0NxaGt2SWNQWEdfdVBkVklJQ010X1FDUQ?oc=5",
-            "published": "Tue, 15 Dec 2026 11:22:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
+            "ministry": "Election Commission",
             "category": "Governance & Policy",
-            "title": "Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav",
-            "summary": "Press Information Bureau (Govt of India) update on Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav.",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42amlGY0ZHWVVKanBySFNqMUkwb2hrWDlrdkM1SXB6eHMwUExPaDljU0lFUUFpczBSTW5namFfLXM4U1FsVXgtQU51d1hkOUxXMUVDcXBIV0dGdUd6aGlObWJLanMwdC1hQXc?oc=5",
-            "published": "Tue, 15 Dec 2026 10:56:00 GMT",
+            "title": "General Elections to Legislative Assemblies 2027: ECI Reviews Poll Preparedness for the Forthcoming Assembly Elections in Uttarakhand",
+            "summary": "Official PIB release (Election Commission).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350479",
+            "published": "",
             "language": "en"
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "Apply for Fresh Accreditation",
-            "summary": "Press Information Bureau (Govt of India) update on Apply for Fresh Accreditation.",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazFGbG9HM1JlakhGVlBlc3pDV1RUNmVCS0VmUmpIRWNfa1VFZk9mZGZzd09RN3FQSnhRa3pkUExUWmc3UmdOSDNzUTdFTGlwc3ltQ3pQcWh3Y0ZWUlNnbkU5b1AxUzdkeFltMlllMnhuanlTVUUxMVRtREtvcmFud2ZKLW1fRExq?oc=5",
-            "published": "Tue, 15 Dec 2026 09:58:28 GMT",
+            "ministry": "Election Commission",
+            "category": "Governance & Policy",
+            "title": "Biennial Election to the Uttar Pradesh Legislative Council by the members of Legislative Assembly (MLAs) to be held on 7th January, 2027",
+            "summary": "Official PIB release (Election Commission).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350350",
+            "published": "",
             "language": "en"
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "NHRC, India to hold 'Open Hearing and Camp Sitting' at Bengaluru, Karnataka on 17th and 18th December 2026",
-            "summary": "Press Information Bureau (Govt of India) update on NHRC, India to hold 'Open Hearing and Camp Sitting' at Bengaluru, Karnataka on 17th and 18th December 2026.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfbDZLTHBXZTJOMWZmV0s2bE5nRm5pR25SVU8xaXljTXg1MGxrX1JLRk9SU0FnUW9ERTRRUHVkVUEyRjFjWjlKQlRyZGE2MDNkMDgzNmV6Mk1HYmtxc0JlNXQ3R3JOdUZrZUFF?oc=5",
-            "published": "Tue, 15 Dec 2026 09:47:00 GMT",
+            "ministry": "Ministry of Corporate Affairs",
+            "category": "Governance & Policy",
+            "title": "MCA marks 10 years of Insolvency and Bankruptcy Code (IBC), 2016, in Mumbai yesterday",
+            "summary": "Official PIB release (Ministry of Corporate Affairs).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350472",
+            "published": "",
             "language": "en"
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "Maintaining Drugs Standards",
-            "summary": "Press Information Bureau (Govt of India) update on Maintaining Drugs Standards.",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MNWZlR0lOalZyRkpqaXZaWElpZTVJODZHX2hqYnYtSU9IMDROSjRMV0ZrQ3ZadVFTcG1aLUYxNGdwaW9MVjFHeXA0M0ctUkxBdS1lTVpURXRfbW5VX2RIazAwTEN3TTRQN3o4WVVCM3hpSm1wSG1Ca2gtNXA0QQ?oc=5",
-            "published": "Tue, 15 Dec 2026 04:49:00 GMT",
+            "ministry": "Ministry of Defence",
+            "category": "Governance & Policy",
+            "title": "Evolve into a more modern, technology-enabled, transparent & citizen-centric institution to contribute to Viksit Bharat vision: Raksha Mantri to DEO on its centenary celebrations",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350440",
+            "published": "",
             "language": "en"
           },
           {
             "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "National Affairs",
-            "title": "Prime Minister pays homage to Sardar Vallabhbhai Patel on his Punya Tithi",
-            "summary": "Press Information Bureau (Govt of India) update on Prime Minister pays homage to Sardar Vallabhbhai Patel on his Punya Tithi.",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lc1VDTV8xSmxlT1hidE44TWstYmNtc1h3SUZIZkJ2SmRJbjdmVFMyTnZKVVhOZk94LXlUQzNhT2I0QjhqXzY4WkJucFJYZXhTYTFZRXc1VVNrMGVyMS1GMC1DdVB3NWRucElVbzVURktUYkhSbDkwUnB0NDQ?oc=5",
-            "published": "Tue, 15 Dec 2026 04:08:00 GMT",
-            "language": "en"
-          },
-          {
-            "source": "PIB Official",
-            "ministry": "Press Information Bureau",
-            "category": "Economy & Finance",
-            "title": "India–United States Interim Bilateral Trade Agreement",
-            "summary": "Press Information Bureau (Govt of India) update on India–United States Interim Bilateral Trade Agreement.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oUFY5U2xBV25ReVhVYU83aWJQUEgtWGZUOE8tbTRWWjhxNDZBaE9VMnM5RVRxNFB5R1hnckhHUzA1cnJEM0pqR0hvVlh2bEhQSUdxcVoybGh1WGdvMzdpdU5iWXdjYWRmS3p3?oc=5",
-            "published": "Mon, 14 Dec 2026 21:22:00 GMT",
+            "ministry": "Ministry of Defence",
+            "category": "Governance & Policy",
+            "title": "KEEL LAYING OF NEXT GENERATION OFFSHORE PATROL VESSEL, YARD 1284 (SARVATRA)",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350396",
+            "published": "",
             "language": "en"
           }
         ],
         "highlights": [
           {
-            "title": "India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today",
+            "title": "Vice-President graces Indian Chamber of Commerce Foundation Day celebrations; releases ICC Centenary Book",
             "category": "Economy & Finance",
-            "ministry": "Press Information Bureau",
-            "summary": "Press Information Bureau (Govt of India) update on India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HbkpNUTR3MExUODQtOFQ2bm84N1NJTHVsa3ItWVVXblFfSlpTY1lPNG5JamNxbkRwZV9HWUpCUmhCSS1UUWtERDNLOVNDVm1EZ05HQ0EzQzBwUlhrekUxbGtvdFBCdkVMR0Y0?oc=5"
+            "ministry": "Vice President's Secretariat",
+            "summary": "Official PIB release (Vice President's Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350493"
           },
           {
-            "title": "India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students",
-            "category": "Economy & Finance",
-            "ministry": "Press Information Bureau",
-            "summary": "Press Information Bureau (Govt of India) update on India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students.",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VXzBYamk3LTlyNWNNa1k5OWJWT0tidzVhbExDVWZDWDV3dmg1UkR3TzN5Q1p2VThOQmFCMm9xVXBPRzlQanMwbUtUYUhwbnlFa094WWtRRVRfTU50bC1ZWFRobmJEQ0NxaGt2SWNQWEdfdVBkVklJQ010X1FDUQ?oc=5"
-          },
-          {
-            "title": "India–United States Interim Bilateral Trade Agreement",
-            "category": "Economy & Finance",
-            "ministry": "Press Information Bureau",
-            "summary": "Press Information Bureau (Govt of India) update on India–United States Interim Bilateral Trade Agreement.",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oUFY5U2xBV25ReVhVYU83aWJQUEgtWGZUOE8tbTRWWjhxNDZBaE9VMnM5RVRxNFB5R1hnckhHUzA1cnJEM0pqR0hvVlh2bEhQSUdxcVoybGh1WGdvMzdpdU5iWXdjYWRmS3p3?oc=5"
-          },
-          {
-            "title": "Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav",
+            "title": "General Elections to Legislative Assemblies 2027: ECI Reviews Poll Preparedness for the Forthcoming Assembly Elections in Uttarakhand",
             "category": "Governance & Policy",
-            "ministry": "Press Information Bureau",
-            "summary": "Press Information Bureau (Govt of India) update on Department of Posts Extends Aadhaar Service Hours; Aadhaar Services will be available on Sundays at 14 Post Offices in North Gujarat Region – Postmaster General Krishna Kumar Yadav.",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42amlGY0ZHWVVKanBySFNqMUkwb2hrWDlrdkM1SXB6eHMwUExPaDljU0lFUUFpczBSTW5namFfLXM4U1FsVXgtQU51d1hkOUxXMUVDcXBIV0dGdUd6aGlObWJLanMwdC1hQXc?oc=5"
+            "ministry": "Election Commission",
+            "summary": "Official PIB release (Election Commission).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350479"
           },
           {
-            "title": "Prime Minister's remarks at the G20 Summit: Session 2 \"Energy Abundance\"",
+            "title": "Biennial Election to the Uttar Pradesh Legislative Council by the members of Legislative Assembly (MLAs) to be held on 7th January, 2027",
+            "category": "Governance & Policy",
+            "ministry": "Election Commission",
+            "summary": "Official PIB release (Election Commission).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350350"
+          },
+          {
+            "title": "MCA marks 10 years of Insolvency and Bankruptcy Code (IBC), 2016, in Mumbai yesterday",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Corporate Affairs",
+            "summary": "Official PIB release (Ministry of Corporate Affairs).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350472"
+          },
+          {
+            "title": "Evolve into a more modern, technology-enabled, transparent & citizen-centric institution to contribute to Viksit Bharat vision: Raksha Mantri to DEO on its centenary celebrations",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Defence",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350440"
+          },
+          {
+            "title": "KEEL LAYING OF NEXT GENERATION OFFSHORE PATROL VESSEL, YARD 1284 (SARVATRA)",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Defence",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350396"
+          },
+          {
+            "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
             "category": "International",
             "ministry": "Prime Minister's Office",
             "summary": "Official PIB release (Prime Minister's Office).",
-            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350134"
-          },
-          {
-            "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
-            "category": "National Affairs",
-            "ministry": "Press Information Bureau",
-            "summary": "Press Information Bureau (Govt of India) update on IndiGo check-in systems restored after global Microsoft Azure outage.",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5"
-          },
-          {
-            "title": "CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution",
-            "category": "National Affairs",
-            "ministry": "Press Information Bureau",
-            "summary": "Press Information Bureau (Govt of India) update on CAQM stresses stronger Accountability from Municipal Corporations & ULBs of Faridabad, Palwal and Nuh for Abatement of Air Pollution.",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HRGZGdWJIbkpUb0ZTZEVka0s1Rk5ZRE5kdEdKSmhHTnJJZWlZNm05WkNSNExnNkRTY3pBOS1EWmRxbUo0UnlVWWp6ZDBGc1JFRlVZeFlfdy02aUxDbEVYZmpWTFQxUWlkQkE?oc=5"
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2350136"
           }
         ]
       }
