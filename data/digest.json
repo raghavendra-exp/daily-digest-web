@@ -1,7 +1,481 @@
 {
-  "updated_at": "2026-12-17T14:10:25.844822+05:30",
-  "latest_date": "2026-12-17",
+  "updated_at": "2026-12-18T14:03:53.782782+05:30",
+  "latest_date": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-18",
+      "display_date": "Friday, 18 December 2026",
+      "generated_at": "2026-12-18T14:03:53.782737+05:30",
+      "word_power": [
+        {
+          "newspaper": "THE HINDU",
+          "editorial_title": "Dead with pollutants: on the Court and Palar river pollution",
+          "editorial_url": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece",
+          "words": [
+            {
+              "word": "jurisprudence",
+              "ipa": "dʒʊrəsprˈuːdəns",
+              "meaning": "The theoretical study of law.",
+              "synonyms": [
+                "law",
+                "legal philosophy",
+                "legal theory"
+              ],
+              "sentence": "Three decades after the Supreme Court embedded the polluter-pays and precautionary principles in Indian law in Vellore Citizens’ Welfare Forum (1996), it has observed that..."
+            },
+            {
+              "word": "compensation",
+              "ipa": "kɑmpənsˈeɪʃən",
+              "meaning": "The act or principle of compensating.",
+              "synonyms": [
+                "recompense",
+                "reimbursement",
+                "restitution"
+              ],
+              "sentence": "Vellore Citizens has wound its way through several orders since 1991, many necessitated by compensation non-payment and lack of ecological restoration, before gathering new..."
+            },
+            {
+              "word": "intervention",
+              "ipa": "ɪntərvˈɛntʃən",
+              "meaning": "The action of intervening; interfering in some course of events.",
+              "synonyms": [
+                "intercession",
+                "interference",
+                "interposition"
+              ],
+              "sentence": "State legislatures must be given the findings, with deadlines for action and central intervention for failures."
+            },
+            {
+              "word": "contaminate",
+              "ipa": "kəntˈæməneɪt",
+              "meaning": "To make something dangerous or toxic by introducing impurities or foreign matter.",
+              "synonyms": [
+                "foul",
+                "pollute",
+                "muddy"
+              ],
+              "sentence": "The Court also rightly rejected the TNPCB chairman’s submission that during dry periods, effluents infiltrate the soil and contaminate groundwater, while evaporation concen..."
+            },
+            {
+              "word": "evaporation",
+              "ipa": "ɪvæpərˈeɪʃən",
+              "meaning": "The process of a liquid converting to the gaseous state.",
+              "synonyms": [
+                "dehydration",
+                "dessication",
+                "drying up"
+              ],
+              "sentence": "The Court also rightly rejected the TNPCB chairman’s submission that during dry periods, effluents infiltrate the soil and contaminate groundwater, while evaporation concen..."
+            },
+            {
+              "word": "repudiation",
+              "ipa": "rɪpjudiˈeɪʃən",
+              "meaning": "The act of refusing to accept; the act of repudiating.",
+              "synonyms": [
+                "debunking",
+                "renunciation",
+                "refutation"
+              ],
+              "sentence": "That the TNPCB argued thus signals a voluntary repudiation of its duties."
+            },
+            {
+              "word": "restoration",
+              "ipa": "rɛstərˈeɪʃən",
+              "meaning": "The process of bringing an object back to its original state; the process of restoring something.",
+              "synonyms": [
+                "regaining",
+                "renovation",
+                "restitution"
+              ],
+              "sentence": "Vellore Citizens has wound its way through several orders since 1991, many necessitated by compensation non-payment and lack of ecological restoration, before gathering new..."
+            },
+            {
+              "word": "accountable",
+              "ipa": "əkˈaʊntəbəl",
+              "meaning": "Obliged, when called upon, to answer (for one’s deeds); answerable.",
+              "synonyms": [
+                "amenable",
+                "answerable",
+                "responsible"
+              ],
+              "sentence": "Given the similar plight of rivers such as the Yamuna, Sabarmati, Chambal, and Tungabhadra, India should enact laws to hold public and corporate officials accountable for a..."
+            },
+            {
+              "word": "environment",
+              "ipa": "ɪnvˈaɪrənmənt",
+              "meaning": "The natural world or ecosystem.",
+              "synonyms": [
+                "environs",
+                "surround",
+                "surroundings"
+              ],
+              "sentence": "The Environment Ministry told the Lok Sabha last year that 98% of industries complied with effluent standards."
+            },
+            {
+              "word": "overrepresented",
+              "ipa": "ˈoʊvərrɛprəzˈɛntɪd",
+              "meaning": "Represented to an excessive degree, or in excessive numbers.",
+              "synonyms": [
+                "overproportionate",
+                "overpresent",
+                "overbiased"
+              ],
+              "sentence": "SPCBs are also understaffed, although the Boards’ inaction points to regulatory unwillingness, with their leadership posts often being overrepresented by industry associati..."
+            }
+          ]
+        },
+        {
+          "newspaper": "THE INDIAN EXPRESS",
+          "editorial_title": "In Chhattisgarh, Adivasi discontent calls for a listening state",
+          "editorial_url": "https://indianexpress.com/article/opinion/editorials/in-chhattisgarh-adivasi-discontent-calls-for-a-listening-state-11010559/",
+          "words": [
+            {
+              "word": "representation",
+              "ipa": "rɛprəzɛntˈeɪʃən",
+              "meaning": "That which represents something else.",
+              "synonyms": [
+                "agency",
+                "delegacy",
+                "internal representation"
+              ],
+              "sentence": "In a state that has only recently emerged from the long shadow of the Maoist insurgency, discontent among Adivasi groups over issues of identity, land, political representa..."
+            },
+            {
+              "word": "implementation",
+              "ipa": "ɪmpləmɛntˈeɪʃən",
+              "meaning": "The process of moving an idea from concept to reality. In business, engineering and other fields, implementation refers to the building process rather than the design process.",
+              "synonyms": [
+                "carrying out",
+                "effectuation",
+                "execution"
+              ],
+              "sentence": "The grievances articulated by the SAS touch upon wounds old and new — among them, the 32 per cent reservation for Scheduled Tribes in government employment and educational..."
+            },
+            {
+              "word": "delimitation",
+              "ipa": "dɪlɪmɪtˈeɪʃən",
+              "meaning": "A limit or boundary.",
+              "synonyms": [
+                "border",
+                "borderline",
+                "boundary line"
+              ],
+              "sentence": "There are apprehensions over delimitation of constituencies that could affect tribal representation as well as about the introduction of the Uniform Civil Code, though trib..."
+            },
+            {
+              "word": "introduction",
+              "ipa": "ɪntrədˈʌkʃən",
+              "meaning": "The act or process of introducing.",
+              "synonyms": [
+                "debut",
+                "entry",
+                "first appearance"
+              ],
+              "sentence": "There are apprehensions over delimitation of constituencies that could affect tribal representation as well as about the introduction of the Uniform Civil Code, though trib..."
+            },
+            {
+              "word": "deliberation",
+              "ipa": "dɪlɪbərˈeɪʃən",
+              "meaning": "The act of deliberating, or of weighing and examining the reasons for and against a choice or measure; careful consideration; mature reflection.",
+              "synonyms": [
+                "advisement",
+                "calculation",
+                "deliberateness"
+              ],
+              "sentence": "In a state with a long history of Left Wing Extremism, these are complex issues that require patient deliberation and dialogue."
+            },
+            {
+              "word": "conversation",
+              "ipa": "kɑnvərsˈeɪʃən",
+              "meaning": "Expression and exchange of individual ideas through talking with other people; also, a set instance or occasion of such talking.",
+              "synonyms": [
+                "chat",
+                "talk",
+                "discourse"
+              ],
+              "sentence": "The violence at the Assembly must be dealt with according to the law, but the conversation must go beyond it, to address the discontents."
+            },
+            {
+              "word": "reservation",
+              "ipa": "rɛzərvˈeɪʃən",
+              "meaning": "An arrangement by which accommodation or transport arrangements are secured in advance.",
+              "synonyms": [
+                "arriere pensee",
+                "booking",
+                "mental reservation"
+              ],
+              "sentence": "The grievances articulated by the SAS touch upon wounds old and new — among them, the 32 per cent reservation for Scheduled Tribes in government employment and educational..."
+            },
+            {
+              "word": "development",
+              "ipa": "dɪvˈɛləpmənt",
+              "meaning": "The process of developing; growth, directed change.",
+              "synonyms": [
+                "developing",
+                "evolution",
+                "exploitation"
+              ],
+              "sentence": "It calls for building upon the fragile trust restored after the fall of the Red Corridor through welfare initiatives and development."
+            },
+            {
+              "word": "discontent",
+              "ipa": "dɪskəntˈɛnt",
+              "meaning": "Dissatisfaction.",
+              "synonyms": [
+                "discontented",
+                "discontentedness",
+                "discontentment"
+              ],
+              "sentence": "In a state that has only recently emerged from the long shadow of the Maoist insurgency, discontent among Adivasi groups over issues of identity, land, political representa..."
+            },
+            {
+              "word": "constitutional",
+              "ipa": "kɑnstətˈuːʃənəl",
+              "meaning": "Relating to a legal or political constitution (“the basic law of a nation or institution; the formal or informal system of primary principles and laws that regulates a government or other institution”).",
+              "synonyms": [
+                "built-in",
+                "constituent",
+                "constitutive"
+              ],
+              "sentence": "In a state that has only recently emerged from the long shadow of the Maoist insurgency, discontent among Adivasi groups over issues of identity, land, political representa..."
+            }
+          ]
+        }
+      ],
+      "banking_news": {
+        "top_stories": [
+          {
+            "headline": "Banking liquidity records widest shortfall in two years",
+            "two_line_summary": "Liquidity is expected to remain tight in the coming months unless the RBI announces durable liquidity infusion measures, with rising credit demand and an increase in currency in circulation likely to exert further pressure on banking system liquidity, experts said.\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "Tractor loan defaults rising as drought bites",
+            "two_line_summary": "Developments around tractor loan defaults rising as drought bites continue to evolve as market participants track regulatory implications.\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "Jana SFB revises Q2 net NPA down to 0.98% after ₹67 crore guarantee claims",
+            "two_line_summary": "Jana SFB revises Q2 net NPA down to 0.98% after ₹67 crore guarantee claims\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "Indian banks face worst cash crunch in 21 months on tax outflows",
+            "two_line_summary": "Indian banks face worst cash crunch in 21 months on tax outflows\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "Citi appoints Kaustubh Kulkarni Asia South head, to succeed Amol Gupte in March 2027",
+            "two_line_summary": "Citi appoints Kaustubh Kulkarni Asia South head, to succeed Amol Gupte in March 2027\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          },
+          {
+            "headline": "Banking system liquidity slips to ₹42,00 crore deficit on tax outflows",
+            "two_line_summary": "Banking system liquidity slips to ₹42,00 crore deficit on tax outflows\nKey financial stakeholders are assessing operational impacts across the banking sector."
+          }
+        ],
+        "rbi_policy_updates": "• Result of Underwriting Auction conducted on December 18, 2026",
+        "key_data_points": {
+          "repo_rate": "Not available in today's sources",
+          "crr": "Not available in today's sources",
+          "slr": "Not available in today's sources",
+          "cpi_inflation": "Not available in today's sources",
+          "gross_npa": "Not available in today's sources"
+        },
+        "banking_terms": [
+          {
+            "term": "Capital Adequacy Ratio (CAR)",
+            "definition": "The ratio of a bank's capital to its risk-weighted assets, ensuring it can absorb a reasonable amount of losses."
+          },
+          {
+            "term": "Non-Performing Asset (NPA)",
+            "definition": "A loan or advance for which the principal or interest payment remained overdue for a period of 90 days."
+          },
+          {
+            "term": "Marginal Standing Facility (MSF)",
+            "definition": "A penal rate window through which commercial banks can borrow overnight funds from the RBI against approved government securities."
+          },
+          {
+            "term": "Prompt Corrective Action (PCA)",
+            "definition": "A supervisory framework under which the RBI initiates structured remedial measures against financially stressed banks."
+          },
+          {
+            "term": "Liquidity Coverage Ratio (LCR)",
+            "definition": "The requirement ensuring banks maintain an adequate buffer of unencumbered High-Quality Liquid Assets to withstand a 30-day stress scenario."
+          }
+        ]
+      },
+      "pib_feeds": {
+        "items": [
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "National Affairs",
+            "title": "Prime Minister shares an article by Union Minister Shri Piyush Goyal highlighting how the India-EU FTA will boost exports, strengthen domestic value chains and create jobs",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351272",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "Economy & Finance",
+            "title": "Prime Minister highlights economic growth and vast opportunities for youth from three trade deals concluded this week",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351248",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "National Affairs",
+            "title": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351247",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "category": "Governance & Policy",
+            "title": "ICAR- achieves another Genomic Milestone",
+            "summary": "Official PIB release (Ministry of Agriculture & Farmers Welfare).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351253",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Coal",
+            "category": "Governance & Policy",
+            "title": "Ministry of Coal Constitutes High-Level Committee to Inquire into Chinakuri Mine Explosion",
+            "summary": "Official PIB release (Ministry of Coal).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351340",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Defence",
+            "category": "Governance & Policy",
+            "title": "India Optel Limited Upgraded from Schedule ‘B’ to Schedule ‘A’ Category of CPSE",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351324",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Defence",
+            "category": "Governance & Policy",
+            "title": "INDIAN NAVY AND UNITED STATES NAVY SIGN MEMORANDUM OF ARRANGEMENT ON MUTUAL SUBMARINE RESCUE SUPPORT AND COOPERATION",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351320",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Electronics & IT",
+            "category": "Governance & Policy",
+            "title": "Cyber Security Innovation Challenge (CSIC) 2.0 Launched by Ministry of Electronics and Information Technology (MeitY)",
+            "summary": "Official PIB release (Ministry of Electronics & IT).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351326",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Finance",
+            "category": "Economy & Finance",
+            "title": "DRI seizes over 16 kg of amphetamine in Indore; two drug traffickers arrested",
+            "summary": "Official PIB release (Ministry of Finance).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351265",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Finance",
+            "category": "Economy & Finance",
+            "title": "DRI seizes over 6 kg foreign-origin gold worth Rs. 7.77 crore in Maharashtra; two gold smuggling syndicates busted and five persons arrested",
+            "summary": "Official PIB release (Ministry of Finance).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351264",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Home Affairs",
+            "category": "Governance & Policy",
+            "title": "Indian agencies secure deportation of two fugitives Jahnvi Malik and Kunal Mahajan from Azerbaijan: HMO",
+            "summary": "Official PIB release (Ministry of Home Affairs).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351314",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Power",
+            "category": "Governance & Policy",
+            "title": "Union Minister Shri Manohar Lal attends Bhutan’s 119th National Day celebrations at the Royal Bhutanese Embassy in New Delhi",
+            "summary": "Official PIB release (Ministry of Power).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351246",
+            "published": "",
+            "language": "en"
+          }
+        ],
+        "highlights": [
+          {
+            "title": "Prime Minister highlights economic growth and vast opportunities for youth from three trade deals concluded this week",
+            "category": "Economy & Finance",
+            "ministry": "Prime Minister's Office",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351248"
+          },
+          {
+            "title": "DRI seizes over 16 kg of amphetamine in Indore; two drug traffickers arrested",
+            "category": "Economy & Finance",
+            "ministry": "Ministry of Finance",
+            "summary": "Official PIB release (Ministry of Finance).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351265"
+          },
+          {
+            "title": "DRI seizes over 6 kg foreign-origin gold worth Rs. 7.77 crore in Maharashtra; two gold smuggling syndicates busted and five persons arrested",
+            "category": "Economy & Finance",
+            "ministry": "Ministry of Finance",
+            "summary": "Official PIB release (Ministry of Finance).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351264"
+          },
+          {
+            "title": "ICAR- achieves another Genomic Milestone",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Agriculture & Farmers Welfare",
+            "summary": "Official PIB release (Ministry of Agriculture & Farmers Welfare).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351253"
+          },
+          {
+            "title": "Ministry of Coal Constitutes High-Level Committee to Inquire into Chinakuri Mine Explosion",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Coal",
+            "summary": "Official PIB release (Ministry of Coal).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351340"
+          },
+          {
+            "title": "India Optel Limited Upgraded from Schedule ‘B’ to Schedule ‘A’ Category of CPSE",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Defence",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351324"
+          },
+          {
+            "title": "INDIAN NAVY AND UNITED STATES NAVY SIGN MEMORANDUM OF ARRANGEMENT ON MUTUAL SUBMARINE RESCUE SUPPORT AND COOPERATION",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Defence",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2351320"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-17",
       "display_date": "Thursday, 17 December 2026",
