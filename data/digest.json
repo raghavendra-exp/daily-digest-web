@@ -1,7 +1,313 @@
 {
-  "updated_at": "2027-01-01T15:27:53.505529+05:30",
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-02T14:55:35.162089+05:30",
+  "latest_date": "2027-01-02",
   "days": [
+    {
+      "date": "2027-01-02",
+      "display_date": "Saturday, 02 January 2027",
+      "generated_at": "2027-01-02T14:55:35.162059+05:30",
+      "word_power": [
+        {
+          "newspaper": "THE HINDU",
+          "editorial_title": "Deadly slide: On the avalanches in Kashmir",
+          "editorial_url": "https://www.thehindu.com/opinion/editorial/deadly-slide-on-the-avalanches-in-kashmir/article71880531.ece",
+          "words": [
+            {
+              "word": "precipitation",
+              "ipa": "prɪsɪpɪtˈeɪʃən",
+              "meaning": "Any or all of the forms of water particles, whether liquid or solid, that fall from the upper atmosphere (e.g., rain, hail, snow or sleet). It is a major class of hydrometeor, but it is distinguished from cloud, fog, dew, rime, frost, etc., in that it must fall. It is distinguished from cloud and virga in that it must reach the ground.",
+              "synonyms": [
+                "downfall",
+                "rainfall",
+                "snowfall"
+              ],
+              "sentence": "The IMD has also said a cyclonic circulation over north Pakistan and parts of J&K helped prolong the precipitation."
+            },
+            {
+              "word": "consolidation",
+              "ipa": "kənsɑlədˈeɪʃən",
+              "meaning": "The act or process of consolidating, making firm, or uniting; the state of being consolidated.",
+              "synonyms": [
+                "integration",
+                "merger",
+                "amalgamation"
+              ],
+              "sentence": "Avalanches can strike within seconds, while consolidation of the ice mass at rest rapidly decreases survival chances.Climate change is altering rain and snow schedules."
+            },
+            {
+              "word": "indispensable",
+              "ipa": "ɪndɪspˈɛnsəbəl",
+              "meaning": "Absolutely necessary or requisite; that one cannot do without.",
+              "synonyms": [
+                "critical",
+                "essential",
+                "necessary"
+              ],
+              "sentence": "Acting before is thus more valuable than acting after, rendering early-warning systems indispensable."
+            },
+            {
+              "word": "connectivity",
+              "ipa": "kənɛktˈɪvɪti",
+              "meaning": "The state of being connected",
+              "synonyms": [
+                "connectedness",
+                "interlinkage",
+                "interconnection"
+              ],
+              "sentence": "A Parliamentary Standing Committee on Home Affairs report had warned in August that last-mile connectivity vis-à-vis early warnings sported major gaps in Bandipora, Kupwara..."
+            },
+            {
+              "word": "consolidate",
+              "ipa": "kənsˈɑːlɪdeɪt",
+              "meaning": "To combine into a single unit; to group together or join.",
+              "synonyms": [
+                "secure",
+                "stabilize",
+                "fortify"
+              ],
+              "sentence": "Snow being deposited in such a rush increases the risk of avalanches by loading the underlying snowpack faster than it can consolidate."
+            },
+            {
+              "word": "circulation",
+              "ipa": "sˈɜːrkjəleɪʃən",
+              "meaning": "The act of passing from place to place or person to person; free diffusion; transmission.",
+              "synonyms": [
+                "airing",
+                "dissemination",
+                "public exposure"
+              ],
+              "sentence": "The IMD has also said a cyclonic circulation over north Pakistan and parts of J&K helped prolong the precipitation."
+            },
+            {
+              "word": "demonstrate",
+              "ipa": "dˈɛmənstreɪt",
+              "meaning": "To show, display, or present; to prove or make evident",
+              "synonyms": [
+                "ascertain",
+                "attest",
+                "certify"
+              ],
+              "sentence": "Finally, while India launched a nationwide cell broadcast system in May 2026, the events in Gurez demonstrate that this still requires infrastructure to survive disasters —..."
+            },
+            {
+              "word": "countenance",
+              "ipa": "kˈaʊntənəns",
+              "meaning": "Appearance, especially the features and expression of the face.",
+              "synonyms": [
+                "allow",
+                "endorsement",
+                "imprimatur"
+              ],
+              "sentence": "Finally, while India launched a nationwide cell broadcast system in May 2026, the events in Gurez demonstrate that this still requires infrastructure to survive disasters —..."
+            },
+            {
+              "word": "meteorological",
+              "ipa": "mitiɔrəlˈɑːdʒɪkəl",
+              "meaning": "Of or pertaining to meteorology.",
+              "synonyms": [
+                "meteoric",
+                "meteorologic",
+                "aerological"
+              ],
+              "sentence": "According to the India Meteorological Department (IMD), Gurez had received 302 cm of fresh snow between December 25 and 28."
+            },
+            {
+              "word": "department",
+              "ipa": "dɪpˈɑːrtmənt",
+              "meaning": "A subdivision of an organization.",
+              "synonyms": [
+                "section",
+                "branch",
+                "unit"
+              ],
+              "sentence": "According to the India Meteorological Department (IMD), Gurez had received 302 cm of fresh snow between December 25 and 28."
+            }
+          ]
+        },
+        {
+          "newspaper": "THE INDIAN EXPRESS",
+          "editorial_title": "Happy New Year, there’s work to be done",
+          "editorial_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEdHZnBPa3Z5MW1Hd3JMTWVkai1QNjRtR1lQSWJaVU1oeTBZekhScmowV01DQzdlZFF6OGRhN3BuZzNHbF92RDc1ODBRbnFSMFFGMXM1WWhmVFhkYUN1bDM2TlpZaExGRTI5MjR1eEJnNmJmWTF4TW8tX3E1a05RU3BTRVB0bHBZcGFJZG9pUXhCY2t2bHJpNGdvOHZQckZ2aGJoZnRWbmtqQVpjSFNjNkcxRzU0OVVUbl9UTldiONIBxgFBVV95cUxPU0ZuVUs0QTdVVGVpaXZsc29Fa2Jxb0tEQzVRYTN0dXY3UW1pLTdPTkgtRC0yMmlpM0JKUW42VEVnS0JhQm5SN290OFJmSFY4V3BvT003SUI3c3IyMmZSTHBjbmlSM29aX3hVZVNfenlmaEQ5S0didnZjWk15Q3Jic1RBUmJfc01ydHNFeUgwSnhOSTJ6UTJRQUtNbWFoM2otdFFMbzdhRlhscEwwX2hTZmZDdVh1aS1hWFBuOHVLdXMyMk1TUHc?oc=5",
+          "words": []
+        }
+      ],
+      "banking_news": null,
+      "pib_feeds": {
+        "items": [
+          {
+            "source": "PIB Official",
+            "ministry": "Vice President's Secretariat",
+            "category": "National Affairs",
+            "title": "Vice-President inaugurates ‘Nari Shakti Varsh 2027’ and State-wide Drug De-Addiction Campaign in Madhya Pradesh",
+            "summary": "Official PIB release (Vice President's Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358477",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Vice President's Secretariat",
+            "category": "National Affairs",
+            "title": "Vice-President launches ‘Arogya Vasundhara’ in Jabalpur, calls for strengthening women’s healthcare and early cancer detection.",
+            "summary": "Official PIB release (Vice President's Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358472",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "National Affairs",
+            "title": "Prime Minister distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358473",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "National Affairs",
+            "title": "English rendering of PM's speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358442",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "International",
+            "title": "Prime Minister expresses deep concern over recent developments in West Asia; urges restraint, dialogue and diplomacy",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358438",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Prime Minister's Office",
+            "category": "National Affairs",
+            "title": "Prime Minister remembers Mannathu Padmanabhan Ji on his birth anniversary",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358392",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
+            "category": "Governance & Policy",
+            "title": "BIS Introduces First Indian Standard for School Shoes, Sets Quality and Safety Benchmarks for Children’s Footwear",
+            "summary": "Official PIB release (Ministry of Consumer Affairs, Food & Public Distribution).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358469",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Defence",
+            "category": "Governance & Policy",
+            "title": "DRDO Celebrates its 69th Foundation Day",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358435",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Electronics & IT",
+            "category": "Governance & Policy",
+            "title": "“Digital life is Practically Embedded in our day-to-day living Heightening the risk of Online Harms”: Shri Ashwini Vaishnaw",
+            "summary": "Official PIB release (Ministry of Electronics & IT).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358420",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Electronics & IT",
+            "category": "Governance & Policy",
+            "title": "Online Safety Fund Proposed to Mobilise Resources for a Safer Digital Ecosystem: Shri Ashwini Vaishnaw",
+            "summary": "Official PIB release (Ministry of Electronics & IT).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358419",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "Ministry of Electronics & IT",
+            "category": "Governance & Policy",
+            "title": "Technology Can Help Identify Unusual Online Behaviour and Prevent Cyber Fraud: Shri Ashwini Vaishnaw",
+            "summary": "Official PIB release (Ministry of Electronics & IT).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358418",
+            "published": "",
+            "language": "en"
+          },
+          {
+            "source": "PIB Official",
+            "ministry": "PIB Backgrounder",
+            "category": "National Affairs",
+            "title": "India’s Expanding Financial Inclusion Landscape",
+            "summary": "Official PIB release (PIB Backgrounder).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358425",
+            "published": "",
+            "language": "en"
+          }
+        ],
+        "highlights": [
+          {
+            "title": "BIS Introduces First Indian Standard for School Shoes, Sets Quality and Safety Benchmarks for Children’s Footwear",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
+            "summary": "Official PIB release (Ministry of Consumer Affairs, Food & Public Distribution).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358469"
+          },
+          {
+            "title": "DRDO Celebrates its 69th Foundation Day",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Defence",
+            "summary": "Official PIB release (Ministry of Defence).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358435"
+          },
+          {
+            "title": "“Digital life is Practically Embedded in our day-to-day living Heightening the risk of Online Harms”: Shri Ashwini Vaishnaw",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Electronics & IT",
+            "summary": "Official PIB release (Ministry of Electronics & IT).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358420"
+          },
+          {
+            "title": "Online Safety Fund Proposed to Mobilise Resources for a Safer Digital Ecosystem: Shri Ashwini Vaishnaw",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Electronics & IT",
+            "summary": "Official PIB release (Ministry of Electronics & IT).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358419"
+          },
+          {
+            "title": "Technology Can Help Identify Unusual Online Behaviour and Prevent Cyber Fraud: Shri Ashwini Vaishnaw",
+            "category": "Governance & Policy",
+            "ministry": "Ministry of Electronics & IT",
+            "summary": "Official PIB release (Ministry of Electronics & IT).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358418"
+          },
+          {
+            "title": "Prime Minister expresses deep concern over recent developments in West Asia; urges restraint, dialogue and diplomacy",
+            "category": "International",
+            "ministry": "Prime Minister's Office",
+            "summary": "Official PIB release (Prime Minister's Office).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358438"
+          },
+          {
+            "title": "Vice-President inaugurates ‘Nari Shakti Varsh 2027’ and State-wide Drug De-Addiction Campaign in Madhya Pradesh",
+            "category": "National Affairs",
+            "ministry": "Vice President's Secretariat",
+            "summary": "Official PIB release (Vice President's Secretariat).",
+            "url": "https://pib.gov.in/PressReleaseDetail.aspx?PRID=2358477"
+          }
+        ]
+      }
+    },
     {
       "date": "2027-01-01",
       "display_date": "Friday, 01 January 2027",
